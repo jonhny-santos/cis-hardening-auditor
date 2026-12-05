@@ -1,0 +1,15 @@
+﻿# Compilação PyInstaller
+build/
+dist/
+*.spec
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*.class
+.venv/
+venv/
+
+# Relatórios locais de auditoria
+cis_v8_audit_*.html
+cis_v8_audit_*.json
